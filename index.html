@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fbe5ed">
+<title>Bhoomi, this one’s for you ♡</title>
+<meta name="claude:search" content="An interactive birthday card for Bhoomi with six swipeable pages: a live countdown, a wish-and-blow-out-the-candle cake, a polaroid photo gallery where photos can be added, a handwritten letter, and a secret envelope. Pink, soft and scrapbook-like, with confetti and an optional music-box melody. Photos that get added are remembered on the device, and the candle can be blown out through the microphone. There is a light and dark mode switch and a share button. It opens with a tap-and-hold heart. A sing-along lyric bar lights up each word of Happy Birthday while the melody plays. Similar to a digital greeting card.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;600&family=Sacramento&display=swap">
+<link rel="stylesheet" href="style.css"></head><body class="locked">
+<div class="gate" id="gate"><div class="gate-card"><div class="kicker">A little something for Bhoomi</div>
+<button class="holdbtn" id="holdBtn" aria-label="Press and hold to open your surprise"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="trk" cx="60" cy="60" r="52"/><circle class="ring" id="ring" cx="60" cy="60" r="52"/></svg><span>♡</span></button>
+<div class="script">Tap and hold</div><p class="copy" id="holdHint">Keep your finger on the heart to open your surprise ✨</p></div></div>
+<div class="progress"><span id="progress"></span></div>
+<header class="topbar"><div class="logo">a little something for Bhoomi ♡</div><div class="top-right"><button class="music" id="themeBtn" aria-label="Switch light or dark look">◐</button><span class="counter" id="counter">01 / 06</span><button class="music" id="musicBtn">♫ Play a melody</button></div></header>
+<main class="stage">
+<section class="page active"><div class="inner welcome-card"><span class="daisy" style="left:-3%;top:4%">✿</span><span class="daisy" style="right:-3%;bottom:2%">❀</span>
+<div class="stamp">🎀</div><div class="kicker">A little birthday story · made with love</div><h1>For<br>Bhoomi</h1><div class="script">my sister, my best friend</div>
+<p class="copy">Some people make life brighter just by being in it. You’re one of those people. I made six little moments for you — and each one comes with a piece of my heart.</p>
+<div class="ornament">♡ ✧ ♡ ✧ ♡</div><div class="pill">TAP “NEXT” OR SWIPE TO OPEN ✦</div></div></section>
+<section class="page"><div class="inner"><div class="kicker">Save the sweetest date</div><h2>The world got<br>a little brighter</h2><div class="script">the day you were born ♡</div>
+<div class="count-card"><div class="date-script" id="dateLabel">January 27</div><div class="timer"><div class="time"><strong id="days">--</strong><span>Days</span></div><div class="time"><strong id="hours">--</strong><span>Hours</span></div><div class="time"><strong id="mins">--</strong><span>Minutes</span></div><div class="time"><strong id="secs">--</strong><span>Seconds</span></div></div>
+<p class="copy" id="countMsg" style="margin:8px auto 0">A whole day dedicated to celebrating the lovely human you are. I can’t wait to celebrate you! 💗</p></div></div></section>
+<section class="page"><div class="inner"><div class="kicker">A wish wrapped in frosting</div><h2>Make a wish,<br>birthday girl</h2>
+<p class="copy" style="margin:8px auto">Type your wish (it stays on your screen only), then blow out the candle.</p>
+<input class="wish-input" id="wish" maxlength="80" placeholder="I wish for…" autocomplete="off">
+<div class="cake-scene" id="cakeScene"><div class="cake-shadow"></div><div class="plate"></div><div class="cake-body"><div class="drip"></div><div class="cake-heart">♡</div></div><div class="candle"></div><div class="flame"></div></div>
+<button class="primary" id="blowBtn">Blow out your candle ✨</button> <button class="navbtn" id="micBtn">🎤 Or really blow</button><p id="cakeText" class="copy" style="margin-top:10px">May every wish your heart whispers find its way to you.</p></div></section>
+<section class="page"><div class="inner"><div class="memory-layout"><div class="memory-intro"><div class="kicker">Little moments, forever memories</div><h2>Our story<br>in snapshots</h2>
+<p class="copy">Every picture holds a little piece of our story — and there are so many more still waiting to happen. Tap any frame to add or change its photo.</p><div class="pill">SIX LITTLE PIECES OF HAPPINESS ♡</div></div><div class="photo-grid" id="photoGrid"></div></div></div></section>
+<section class="page"><div class="inner"><div class="kicker">Words I hope you keep</div><h2>A letter from<br>my heart to yours</h2>
+<div class="letter-wrap"><article class="letter-paper"><h3>My dearest Bhoomi,</h3>
+<p>Happy Birthday to my sister and my forever best friend! 💗</p>
+<p>Life gave me many beautiful things, but having you by my side is one of the sweetest gifts. Thank you for being my safe place, my loudest laugh, my partner in silly moments, and the person who makes ordinary days feel special.</p>
+<p>I hope this new year of your life brings you endless reasons to smile, dreams that come true, adventures that make your heart happy, and the kind of love you so freely give to everyone around you.</p>
+<p>No matter how much we grow or where life takes us, you will always have me cheering for you. I am so lucky that I get to call you my sister — and even luckier that I get to call you my best friend.</p>
+<p>Keep shining, keep smiling, and never forget how deeply you are loved.</p><div class="sign">Forever your biggest fan ♡</div></article></div></div></section>
+<section class="page"><div class="inner"><div class="kicker">The last little gift</div><h2>Something<br>just between us</h2><p class="copy" style="margin:8px auto">There’s one last message waiting inside this envelope. Tap the seal to open it.</p>
+<button class="secret-envelope" id="envelope" aria-label="Open the envelope"><div class="env-back"></div><div class="env-letter"><b>For my favourite person ♡</b>A little reminder…</div><div class="env-front"></div><div class="env-flap"></div><div class="seal">♡</div></button>
+<div class="secret-copy" id="secretCopy"><div class="script">Bhoomi, I choose you.</div><p>If I could choose my sister in every lifetime, I would choose you every single time. Thank you for being my home in human form, my best friend, and my forever person. I love you more than all the stars, sprinkles and pink hearts in the universe. 💗</p><div style="font-size:25px">🎂 🌷 🎀 ✨</div></div>
+<p class="copy">Happy Birthday, my forever best friend. I love you. ♡</p><button class="navbtn" id="shareBtn">Share this card ♡</button></div></section>
+</main>
+<footer class="nav"><button class="navbtn" id="back" disabled>← Back</button><div class="dots" id="dots"></div><button class="navbtn next" id="next">Next →</button></footer>
+<div class="lyric" id="lyric" aria-hidden="true"></div>
+<canvas id="confetti"></canvas>
+<script src="script.js" defer></script></body></html>
